@@ -1,5 +1,6 @@
 <!-- 상단 배너 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E8B57,100:0077B6&height=220&section=header&text=%EA%B9%80%20%EC%84%A0&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Online%20MD%20%40%20XEXYMIX&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A0A0A&height=200&section=header&text=%EA%B9%80%20%EC%84%A0&fontColor=ffffff&fontSize=56&fontAlignY=42&desc=ONLINE%20MD%20%C2%B7%20XEXYMIX&descAlignY=68&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E8B57,100:0077B6&height=6&section=header" width="100%" />
 
 <div align="center">
 
@@ -80,4 +81,4 @@
 <a href="https://www.xexymix.com"><img src="https://img.shields.io/badge/XEXYMIX-2E8B57?style=for-the-badge&logoColor=white" /></a>
 
 <!-- 하단 배너 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,100:2E8B57&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E8B57,100:0077B6&height=6&section=header" width="100%" />
